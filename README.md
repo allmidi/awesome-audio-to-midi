@@ -53,6 +53,7 @@ care about — "free online converter" says nothing about where your file goes.
 | [Melody Scanner](https://melodyscanner.com/) | Audio file | MIDI, sheet music | Server | Free tier, paid export. |
 | [Muscriptor](https://muscriptor.kyutai.org/) | Audio file | MIDI | Server | Research demo; one of the few aiming at full mixes. |
 | [PixelTools](https://pixeltools.io/audio-to-midi/) | Audio file | MIDI | In browser | Part of a multi-tool site. |
+| [Guitar Chords From MP3](https://chordfinderfromaudio.com/guitar-chords-from-mp3) | Audio file | Chord chart, chord-voicing MIDI, PDF | In browser | Free chord analysis and capo adjustment. MIDI or PDF export uses one credit. Converts estimated chord changes into MIDI voicings. Contributor’s project. |
 
 ## Open-source models and libraries
 
