@@ -130,6 +130,8 @@ Transcription quality jumps if you separate first.
 
 ## Datasets and evaluation
 
+- [Synthetic Audio-to-MIDI QA Fixtures](https://github.com/jy00040015/audio-to-midi-synthetic-fixtures) — Small generated WAV/MIDI pairs with exact note-event ground truth for repeatable transcription checks; synthetic data, not real-performance benchmark. Maintainer disclosure: same publisher as [MakeItMidi](https://makeitmidi.com/).
+
 - [Slakh](http://www.slakh.com/) — synthesized multi-track audio with ground-truth MIDI.
 - [MAESTRO](https://magenta.tensorflow.org/datasets/maestro) — piano performances with aligned MIDI.
 - [MAPS](https://github.com/valentinradu/MAPS) — piano audio with aligned MIDI.
@@ -157,3 +159,4 @@ Maintained by the team behind [NoteMidi](https://notemidi.com/). NoteMidi is lis
 [Online converters](#online-converters) with that fact marked in the table. Tools are
 added because they exist and work, not because of any relationship with this project.
 Corrections and removals are welcome via issue.
+
